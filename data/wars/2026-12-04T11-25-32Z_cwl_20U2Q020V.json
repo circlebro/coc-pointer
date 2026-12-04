@@ -1,0 +1,346 @@
+{
+  "war_type": "cwl",
+  "start_time": "2026-12-03T11:25:32Z",
+  "end_time": "2026-12-04T11:25:32Z",
+  "team_size": 30,
+  "attacks_per_member": 1,
+  "in_progress": false,
+  "round_no": 2,
+  "total_rounds": 7,
+  "opponent": {
+    "tag": "#20U2Q020V",
+    "name": "ae văn thai"
+  },
+  "members": [
+    {
+      "tag": "#GGPVQYPRV",
+      "name": "Luckyky",
+      "townhall": 18,
+      "attacks": [
+        {
+          "order": 20,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#LQY0G90U0",
+      "name": "Love2",
+      "townhall": 18,
+      "attacks": [
+        {
+          "order": 14,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#GVJPU90U9",
+      "name": "에스프리",
+      "townhall": 17,
+      "attacks": [
+        {
+          "order": 1,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#GVVPR2GQJ",
+      "name": "따뚜",
+      "townhall": 18,
+      "attacks": [
+        {
+          "order": 13,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#GJP8RGY9Q",
+      "name": "짜노리",
+      "townhall": 17,
+      "attacks": [
+        {
+          "order": 3,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#R029PG2G8",
+      "name": "물정령",
+      "townhall": 18,
+      "attacks": [
+        {
+          "order": 22,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#GCVGV992U",
+      "name": "완두콩",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 11,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#20Y9Q022P",
+      "name": "광개토대왕",
+      "townhall": 18,
+      "attacks": [
+        {
+          "order": 23,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#2YP22YJGL",
+      "name": "p.j.h",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 27,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#9Q90UL29",
+      "name": "군밤",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 6,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#R0VCVQQ2G",
+      "name": "또가스",
+      "townhall": 18,
+      "attacks": [
+        {
+          "order": 30,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#Q2R82VYG0",
+      "name": "미친개",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 29,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#PQL8PG0V",
+      "name": "Love",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 16,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#UJCV02GJ",
+      "name": "원형",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 21,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#G2UG9R9VG",
+      "name": "......",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 48,
+          "stars": 2
+        }
+      ]
+    },
+    {
+      "tag": "#GCCLLUPCG",
+      "name": "제니남편",
+      "townhall": 17,
+      "attacks": [
+        {
+          "order": 4,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#GR9UGPQVJ",
+      "name": "청사과",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 42,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#R929LVJRP",
+      "name": "라이프세이버",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 40,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#GQRPGJYR2",
+      "name": "왕꺾츄주우재",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 28,
+          "stars": 2
+        }
+      ]
+    },
+    {
+      "tag": "#GCV2GRPCP",
+      "name": "마늘배미",
+      "townhall": 17,
+      "attacks": [
+        {
+          "order": 33,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#PCU09GVR",
+      "name": "개장군이",
+      "townhall": 18,
+      "attacks": [
+        {
+          "order": 47,
+          "stars": 2
+        }
+      ]
+    },
+    {
+      "tag": "#LGVL8L2JC",
+      "name": "✨Mad✨",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 8,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#22VR8LP99",
+      "name": "0000000000",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 37,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#RR28RJQU",
+      "name": "영국물리치료사",
+      "townhall": 17,
+      "attacks": [
+        {
+          "order": 32,
+          "stars": 2
+        }
+      ]
+    },
+    {
+      "tag": "#GURVCV0CU",
+      "name": "Taimanin",
+      "townhall": 18,
+      "attacks": [
+        {
+          "order": 19,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#GJ0QYQY0Y",
+      "name": "제니",
+      "townhall": 17,
+      "attacks": [
+        {
+          "order": 7,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#G0PRGR2V2",
+      "name": "Best",
+      "townhall": 17,
+      "attacks": [
+        {
+          "order": 15,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#GRG8GCGRV",
+      "name": "도토리",
+      "townhall": 19,
+      "attacks": [
+        {
+          "order": 9,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#GRGQCPP2Q",
+      "name": "Jelfish",
+      "townhall": 18,
+      "attacks": [
+        {
+          "order": 39,
+          "stars": 3
+        }
+      ]
+    },
+    {
+      "tag": "#YC9QLYY98",
+      "name": "아아",
+      "townhall": 17,
+      "attacks": [
+        {
+          "order": 50,
+          "stars": 3
+        }
+      ]
+    }
+  ]
+}
