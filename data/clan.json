@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T14:39:26Z",
+  "fetched_at": "2026-12-08T15:18:47Z",
   "name": "미니언즈",
   "tag": "#2C8L822LQ",
   "members": [
@@ -8,18 +8,27 @@
       "name": "도토리",
       "role": "leader",
       "townhall": 19,
-      "trophies": 5106,
-      "donations": 9009,
-      "donations_received": 4870
+      "trophies": 5053,
+      "donations": 10186,
+      "donations_received": 5530
+    },
+    {
+      "tag": "#GR9UGPQVJ",
+      "name": "청사과",
+      "role": "admin",
+      "townhall": 19,
+      "trophies": 712,
+      "donations": 1894,
+      "donations_received": 3252
     },
     {
       "tag": "#2YP22YJGL",
       "name": "p.j.h",
       "role": "admin",
       "townhall": 19,
-      "trophies": 0,
-      "donations": 690,
-      "donations_received": 743
+      "trophies": 271,
+      "donations": 986,
+      "donations_received": 931
     },
     {
       "tag": "#Q2R82VYG0",
@@ -27,25 +36,43 @@
       "role": "coLeader",
       "townhall": 19,
       "trophies": 0,
-      "donations": 564,
+      "donations": 659,
       "donations_received": 0
     },
     {
-      "tag": "#GR9UGPQVJ",
-      "name": "청사과",
+      "tag": "#PQL8PG0V",
+      "name": "Love",
       "role": "admin",
       "townhall": 19,
-      "trophies": 0,
-      "donations": 1593,
-      "donations_received": 1918
+      "trophies": 469,
+      "donations": 5477,
+      "donations_received": 4604
+    },
+    {
+      "tag": "#R929LVJRP",
+      "name": "라이프세이버",
+      "role": "coLeader",
+      "townhall": 19,
+      "trophies": 319,
+      "donations": 500,
+      "donations_received": 1869
+    },
+    {
+      "tag": "#LGVL8L2JC",
+      "name": "✨Mad✨",
+      "role": "admin",
+      "townhall": 19,
+      "trophies": 283,
+      "donations": 3254,
+      "donations_received": 2139
     },
     {
       "tag": "#GCVGV992U",
       "name": "완두콩",
       "role": "admin",
       "townhall": 19,
-      "trophies": 0,
-      "donations": 5812,
+      "trophies": 52,
+      "donations": 6420,
       "donations_received": 2332
     },
     {
@@ -53,53 +80,26 @@
       "name": "군밤",
       "role": "admin",
       "townhall": 19,
-      "trophies": 0,
-      "donations": 560,
-      "donations_received": 993
-    },
-    {
-      "tag": "#PQL8PG0V",
-      "name": "Love",
-      "role": "admin",
-      "townhall": 19,
-      "trophies": 0,
-      "donations": 3253,
-      "donations_received": 3143
-    },
-    {
-      "tag": "#R929LVJRP",
-      "name": "라이프세이버",
-      "role": "coLeader",
-      "townhall": 19,
-      "trophies": 0,
-      "donations": 455,
-      "donations_received": 835
-    },
-    {
-      "tag": "#LGVL8L2JC",
-      "name": "✨Mad✨",
-      "role": "admin",
-      "townhall": 19,
-      "trophies": 0,
-      "donations": 2845,
-      "donations_received": 1672
+      "trophies": 48,
+      "donations": 605,
+      "donations_received": 1052
     },
     {
       "tag": "#LQY0G90U0",
       "name": "Love2",
       "role": "member",
       "townhall": 18,
-      "trophies": 0,
-      "donations": 2668,
-      "donations_received": 2471
+      "trophies": 484,
+      "donations": 4086,
+      "donations_received": 4200
     },
     {
       "tag": "#UJCV02GJ",
       "name": "원형",
       "role": "admin",
       "townhall": 19,
-      "trophies": 0,
-      "donations": 1232,
+      "trophies": 25,
+      "donations": 1511,
       "donations_received": 2114
     },
     {
@@ -107,88 +107,115 @@
       "name": "0000000000",
       "role": "member",
       "townhall": 19,
-      "trophies": 0,
-      "donations": 253,
-      "donations_received": 1206
-    },
-    {
-      "tag": "#VRUYL8CL",
-      "name": "js",
-      "role": "member",
-      "townhall": 19,
-      "trophies": 0,
-      "donations": 434,
-      "donations_received": 659
+      "trophies": 8,
+      "donations": 339,
+      "donations_received": 1332
     },
     {
       "tag": "#GVVPR2GQJ",
       "name": "따뚜",
       "role": "admin",
       "townhall": 18,
-      "trophies": 0,
-      "donations": 106,
-      "donations_received": 563
-    },
-    {
-      "tag": "#YVRVRCPR8",
-      "name": "환타파인",
-      "role": "member",
-      "townhall": 18,
-      "trophies": 0,
-      "donations": 214,
-      "donations_received": 1157
-    },
-    {
-      "tag": "#QRQPQ08GV",
-      "name": "엄마예쁘네",
-      "role": "member",
-      "townhall": 18,
-      "trophies": 0,
-      "donations": 82,
-      "donations_received": 297
-    },
-    {
-      "tag": "#GQRPGJYR2",
-      "name": "왕꺾츄주우재",
-      "role": "member",
-      "townhall": 19,
-      "trophies": 0,
-      "donations": 757,
-      "donations_received": 0
+      "trophies": 349,
+      "donations": 169,
+      "donations_received": 651
     },
     {
       "tag": "#YC9QLYY98",
       "name": "아아",
       "role": "member",
       "townhall": 17,
-      "trophies": 0,
+      "trophies": 157,
       "donations": 194,
       "donations_received": 1048
+    },
+    {
+      "tag": "#YVRVRCPR8",
+      "name": "환타파인",
+      "role": "member",
+      "townhall": 18,
+      "trophies": 126,
+      "donations": 243,
+      "donations_received": 1513
+    },
+    {
+      "tag": "#VRUYL8CL",
+      "name": "js",
+      "role": "member",
+      "townhall": 19,
+      "trophies": 95,
+      "donations": 434,
+      "donations_received": 723
+    },
+    {
+      "tag": "#GQRPGJYR2",
+      "name": "왕꺾츄주우재",
+      "role": "member",
+      "townhall": 19,
+      "trophies": 60,
+      "donations": 835,
+      "donations_received": 0
+    },
+    {
+      "tag": "#QRQPQ08GV",
+      "name": "엄마예쁘네",
+      "role": "member",
+      "townhall": 18,
+      "trophies": 47,
+      "donations": 82,
+      "donations_received": 297
+    },
+    {
+      "tag": "#GL888LV8",
+      "name": "영현",
+      "role": "member",
+      "townhall": 18,
+      "trophies": 0,
+      "donations": 0,
+      "donations_received": 0
+    },
+    {
+      "tag": "#G898G0JJC",
+      "name": "yt.ha",
+      "role": "member",
+      "townhall": 18,
+      "trophies": 476,
+      "donations": 0,
+      "donations_received": 0
     },
     {
       "tag": "#28V0JV9RQ",
       "name": "nunjung",
       "role": "member",
       "townhall": 17,
-      "trophies": 0,
+      "trophies": 131,
       "donations": 99,
-      "donations_received": 2223
+      "donations_received": 2367
     },
     {
       "tag": "#GJP8RGY9Q",
       "name": "짜노리",
       "role": "admin",
       "townhall": 17,
-      "trophies": 0,
+      "trophies": 84,
       "donations": 761,
-      "donations_received": 2345
+      "donations_received": 2806
+    },
+    {
+      "tag": "#RR28RJQU",
+      "name": "영국물리치료사",
+      "role": "member",
+      "townhall": 18,
+      "trophies": 48,
+      "donations": 790,
+      "donations_received": 1305
     },
     {
       "tag": "#20Y9Q022P",
       "name": "광개토대왕",
       "role": "admin",
       "townhall": 18,
-      "trophies": 0,
+      "trophies": 8,
       "donations": 152,
       "donations_received": 0
     },
@@ -202,22 +229,22 @@
       "donations_received": 116
     },
     {
-      "tag": "#G898G0JJC",
-      "name": "yt.ha",
+      "tag": "#PCU09GVR",
+      "name": "개장군이",
       "role": "member",
       "townhall": 18,
-      "trophies": 0,
-      "donations": 0,
+      "trophies": 185,
+      "donations": 1353,
       "donations_received": 0
     },
     {
-      "tag": "#RR28RJQU",
-      "name": "영국물리치료사",
+      "tag": "#QCCR080V2",
+      "name": "호세칸",
       "role": "member",
-      "townhall": 18,
-      "trophies": 0,
-      "donations": 683,
-      "donations_received": 1132
+      "townhall": 19,
+      "trophies": 54,
+      "donations": 25,
+      "donations_received": 119
     },
     {
       "tag": "#GCV2GRPCP",
@@ -229,30 +256,12 @@
       "donations_received": 782
     },
     {
-      "tag": "#PCU09GVR",
-      "name": "개장군이",
-      "role": "member",
-      "townhall": 18,
-      "trophies": 0,
-      "donations": 1209,
-      "donations_received": 0
-    },
-    {
-      "tag": "#QCCR080V2",
-      "name": "호세칸",
-      "role": "member",
-      "townhall": 19,
-      "trophies": 0,
-      "donations": 25,
-      "donations_received": 119
-    },
-    {
       "tag": "#GURVCV0CU",
       "name": "Taimanin",
       "role": "member",
       "townhall": 19,
       "trophies": 0,
-      "donations": 190,
+      "donations": 414,
       "donations_received": 0
     },
     {
@@ -261,16 +270,16 @@
       "role": "member",
       "townhall": 17,
       "trophies": 0,
-      "donations": 82,
-      "donations_received": 1748
+      "donations": 164,
+      "donations_received": 1924
     },
     {
       "tag": "#G2UG9R9VG",
       "name": "......",
       "role": "member",
       "townhall": 19,
-      "trophies": 0,
-      "donations": 422,
+      "trophies": 60,
+      "donations": 570,
       "donations_received": 509
     },
     {
@@ -297,7 +306,7 @@
       "role": "member",
       "townhall": 17,
       "trophies": 0,
-      "donations": 57,
+      "donations": 105,
       "donations_received": 0
     },
     {
@@ -305,9 +314,18 @@
       "name": "에스프리",
       "role": "coLeader",
       "townhall": 17,
-      "trophies": 0,
+      "trophies": 9,
       "donations": 27,
       "donations_received": 0
+    },
+    {
+      "tag": "#QLGRCVPPU",
+      "name": "국대포차",
+      "role": "member",
+      "townhall": 19,
+      "trophies": 9,
+      "donations": 57,
+      "donations_received": 231
     },
     {
       "tag": "#R029PG2G8",
@@ -319,31 +337,31 @@
       "donations_received": 0
     },
     {
-      "tag": "#QLGRCVPPU",
-      "name": "국대포차",
-      "role": "member",
-      "townhall": 19,
-      "trophies": 0,
-      "donations": 57,
-      "donations_received": 175
-    },
-    {
       "tag": "#GGPVQYPRV",
       "name": "Luckyky",
       "role": "member",
       "townhall": 18,
-      "trophies": 0,
-      "donations": 26,
-      "donations_received": 458
+      "trophies": 30,
+      "donations": 38,
+      "donations_received": 516
     },
     {
       "tag": "#P2QJQ8PQ8",
       "name": "뚱냥이",
       "role": "member",
       "townhall": 17,
-      "trophies": 0,
+      "trophies": 27,
       "donations": 0,
       "donations_received": 0
+    },
+    {
+      "tag": "#GJUP88LGY",
+      "name": "공작원",
+      "role": "member",
+      "townhall": 19,
+      "trophies": 45,
+      "donations": 0,
+      "donations_received": 59
     },
     {
       "tag": "#GVGYCY029",
@@ -351,8 +369,8 @@
       "role": "member",
       "townhall": 18,
       "trophies": 0,
-      "donations": 318,
-      "donations_received": 119
+      "donations": 820,
+      "donations_received": 178
     },
     {
       "tag": "#GRGQCPP2Q",
@@ -360,7 +378,7 @@
       "role": "admin",
       "townhall": 19,
       "trophies": 0,
-      "donations": 30,
+      "donations": 303,
       "donations_received": 0
     },
     {
@@ -368,7 +386,7 @@
       "name": "데니스",
       "role": "member",
       "townhall": 17,
-      "trophies": 0,
+      "trophies": 295,
       "donations": 168,
       "donations_received": 88
     },
@@ -377,7 +395,7 @@
       "name": "나이프건",
       "role": "member",
       "townhall": 16,
-      "trophies": 0,
+      "trophies": 57,
       "donations": 0,
       "donations_received": 0
     },
@@ -389,15 +407,6 @@
       "trophies": 0,
       "donations": 0,
       "donations_received": 0
-    },
-    {
-      "tag": "#GJUP88LGY",
-      "name": "공작원",
-      "role": "member",
-      "townhall": 19,
-      "trophies": 0,
-      "donations": 0,
-      "donations_received": 59
     }
   ]
 }
